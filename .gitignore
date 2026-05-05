@@ -1,0 +1,28 @@
+# Build artifacts
+build/
+*.o
+*.dylib
+*.dSYM/
+
+# macOS
+.DS_Store
+._*
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.code-workspace
+
+# Python
+__pycache__/
+*.pyc
+
+# Test scratch
+/tmp/
+*.tmp_insert_dylib
+
+# Logs
+*.log
